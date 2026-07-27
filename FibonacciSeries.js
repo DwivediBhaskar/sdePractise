@@ -21,7 +21,21 @@ function fibonacciSerires(num){
   return result;
 }
 
+function fibonacciSequence(num) {
+    if (num <= 0) return [];
+    if (num === 1) return [0];
+    
+    let result = [0, 1];
 
+    for (let i = 2; i < num; i++) {
+        let nextNum = result[i - 1] + result[i - 2];
+        result.push(nextNum);
+    }
+
+    return result;
+}
+
+console.log("Fibonacci sequence (15 terms):", fibonacciSequence(15));
 // Method 2 
 function fibonacci(num) {
     if (num == 1)
