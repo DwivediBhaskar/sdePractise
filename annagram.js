@@ -12,8 +12,8 @@ console.log(isAnagram("listen", "silent")); // true
 console.log(isAnagram("hello", "world"));   // false
 
 // Method 2: Frequency Counter (Efficient for Large Strings)
-// first comapre the length of string
-// assign one str chr count and will comapre with second str charecter
+// first compare the length of the string
+// assign one str chr count and will compare with second str character
 function isanagramTwo(str1,str2){
   if(str1.length() !== str2.length()){
     return false;
@@ -24,7 +24,7 @@ function isanagramTwo(str1,str2){
  }
   for (let chr of str2){
     if(!count[chr]{
-      rturn false
+      return false
     }
   }
   return true;
