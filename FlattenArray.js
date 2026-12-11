@@ -21,3 +21,18 @@ console.log(flattenRecursive(nested));
 // Solve by  -Array.flat()
 nested.flat(Infinity) // Output: [1, 2, 3, 4, 5, 6]
 // Solve by reduce 
+
+    function flatRecArr(inp) {
+        let output = [];
+            for(let i=0; i < inp.length; i++){
+                if(Array.isArray(inp[i])){
+                    output.push(...flatRecArr(inp[i]));
+                } else {
+                    output.push(inp[i]);
+                }
+            }
+            return output;
+    }
+
+//  return inp.flat(Infinity)
+console.log("Hello, World!",flatRecArr( [1,[2,3],[4,[5,6]]]));
