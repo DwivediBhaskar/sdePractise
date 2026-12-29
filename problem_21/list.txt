@@ -1,94 +1,69 @@
 Here is the complete list of all 21 coding questions from your notes, formatted with example **Inputs** and **Expected Outputs**.
-
 1. **Two Sum**
 Find the indices of two numbers in an array that add up to a given target.
-* **Input:** `nums = [2, 7, 11, 15], target = 9`
-* **Output:** `[0, 1]`
-
+* **Input:** `nums = [2, 7, 11, 15], target = 9` / * **Output:** `[0, 1]`
 
 2. **Valid Anagram**
 Check whether two given strings are anagrams of each other (contain the same characters with the same frequencies).
-* **Input:** `s = "listen", t = "silent"`
-* **Output:** `true`
-
+* **Input:** `s = "listen", t = "silent"`/ * **Output:** `true`
 
 3. **Group Anagrams**
 Group an array of strings so that all anagrams are placed together.
 * **Input:** `["eat", "tea", "tan", "ate", "nat", "bat"]`
 * **Output:** `[["eat", "tea", "ate"], ["tan", "nat"], ["bat"]]`
 
-
 4. **Array Duplicate**
 Find all duplicate elements present in an array.
-* **Input:** `[1, 2, 3, 2, 4, 5, 1]`
-* **Output:** `[1, 2]`
-
+* **Input:** `[1, 2, 3, 2, 4, 5, 1]` / * **Output:** `[1, 2]`
 
 5. **Unique Array** *(Remove Duplicates)*
 Return a new array containing only the unique elements from the input array.
-* **Input:** `[1, 2, 2, 3, 4, 4, 5]`
-* **Output:** `[1, 2, 3, 4, 5]`
-
+* **Input:** `[1, 2, 2, 3, 4, 4, 5]` / * **Output:** `[1, 2, 3, 4, 5]`
 
 6. **Count / Find Repeating Characters**
 Count the occurrences of each character (or find the repeating characters) in a string.
 * **Input:** `"programming"`
 * **Output:** `{ p: 1, r: 2, o: 1, g: 2, a: 1, m: 2, i: 1, n: 1 }` *(repeating: `['r', 'g', 'm']`)*
 
-
 7. **Move Zeros to the End (0 to n)**
 Move all `0`s in an array to the end while maintaining the relative order of the non-zero elements.
-* **Input:** `[0, 1, 0, 3, 12]`
-* **Output:** `[1, 3, 12, 0, 0]`
-
+* **Input:** `[0, 1, 0, 3, 12]` / * **Output:** `[1, 3, 12, 0, 0]`
 
 8. **Move Zeros to the Front in a 0–1 Array**
 Segregate a binary array so that all `0`s are placed at the beginning and all `1`s at the end.
-* **Input:** `[1, 0, 1, 1, 0, 0, 1]`
-* **Output:** `[0, 0, 0, 1, 1, 1, 1]`
-
+* **Input:** `[1, 0, 1, 1, 0, 0, 1]` / * **Output:** `[0, 0, 0, 1, 1, 1, 1]`
 
 9. **String Reverse (All Variations)**
 * **Basic reverse:**
 * **Input:** `"ABCD"`
 * **Output:** `"DCBA"`
 
-
 * **Reverse each word in place:**
 * **Input:** `"Ankit goes temple"`
 * **Output:** `"tiknA seog elpmet"`
 
-
 * **Reverse word order:**
 * **Input:** `"Ankit goes temple"`
 * **Output:** `"temple goes Ankit"`
-
-
-
 
 10. **Reverse Words**
 Reverse the order of words in a sentence (trimming extra spaces).
 * **Input:** `"hello world from javascript"`
 * **Output:** `"javascript from world hello"`
 
-
 11. **Next Greater Element**
 For each element in an array, find the first element to its right that is strictly greater (or `-1` if none exists).
 * **Input:** `[4, 5, 2, 25]`
 * **Output:** `[5, 25, 25, -1]`
-
 
 12. **Flatten Array / Flatten Object**
 * **Flatten Array:**
 * **Input:** `[1, [2, [3, 4], 5], 6]`
 * **Output:** `[1, 2, 3, 4, 5, 6]`
 
-
 * **Flatten Object:**
 * **Input:** `{ a: 1, b: { c: 2, d: { e: 3 } } }`
-* **Output:** `{ "a": 1, "b.c": 2, "b.d.e": 3 }`
-
-
+* **Output:** `{ "a": 1, "b.c": 2, "b.d.e": 3 }
 
 
 13. **Swap Two Values Without Using a Third Variable**
@@ -102,18 +77,14 @@ Determine whether a given number is prime.
 * **Input:** `17`
 * **Output:** `true` *(for `15`, output: `false`)*
 
-
 15. **Palindrome (String & Number)**
 * **String:**
 * **Input:** `"madam"`
 * **Output:** `true`
 
-
 * **Number:**
 * **Input:** `121`
 * **Output:** `true` *(for `123`, output: `false`)*
-
-
 
 
 16. **Maximum and Minimum Difference**
@@ -121,30 +92,25 @@ Find the maximum difference (largest minus smallest) and minimum absolute differ
 * **Input:** `[1, 5, 9, 12, 2]`
 * **Output:** `maxDiff = 11 (12 - 1), minDiff = 1 (2 - 1)`
 
-
 17. **Fibonacci Series**
 Generate the first `n` terms of the Fibonacci sequence.
 * **Input:** `n = 7`
 * **Output:** `[0, 1, 1, 2, 3, 5, 8]`
-
 
 18. **Factorial**
 Calculate the factorial (`n!`) of a non-negative integer.
 * **Input:** `n = 5`
 * **Output:** `120`
 
-
 19. **Group Data in an Array (Group By Key)**
 Group an array of objects by a specified property.
 * **Input:** `data = [{ name: "Amit", role: "dev" }, { name: "Riya", role: "qa" }, { name: "Raj", role: "dev" }], key = "role"`
 * **Output:** `{ dev: [{ name: "Amit", role: "dev" }, { name: "Raj", role: "dev" }], qa: [{ name: "Riya", role: "qa" }] }`
 
-
 20. **Find the Missing Number in an Array**
 Given an array containing `n` distinct numbers taken from `1` to `n + 1` (or `0` to `n`), find the missing one.
 * **Input:** `[1, 2, 4, 5, 6]`
 * **Output:** `3`
-
 
 21. **Largest & Second Largest (or Min & Second Min)**
 Find the largest and second largest unique numbers in an array (and similarly smallest and second smallest).
